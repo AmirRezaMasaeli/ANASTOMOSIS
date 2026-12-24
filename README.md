@@ -41,8 +41,25 @@ The model combines directional growth inspired by [Runions et al. (2005)](https:
 
 Use these results for early design studies. Flow is a relative model value. Width controls the drawing. Engineering design and site performance require independent analysis.
 
+## Origins & Credits
+
+### Architectural Concept — Competition Team
+
+The original concept of **ANASTOMOSIS — The Living Continuum** emerged through a collaborative design process for the 2026 Architecture and Innovation Competition organized by the Jacques Rougerie Foundation.
+
+The conceptual framework and its underlying spatial strategies were developed collectively by the following team members.
+
+- **Amirreza Masaeli**
+- **Arefeh Babakordi**
+- **Isun Azariranjpour**
+- **Negar Hashemolhosseini**
+
+### Computational Design & Plugin Development
+
+Building on the team’s shared vision, **ANASTOMOSIS Live** was developed by Amirreza Masaeli as a Grasshopper plugin to further explore the generative potential of the original architectural concept.
+
 ## Feedback
 
 [Open an issue](https://github.com/AmirRezaMasaeli/ANASTOMOSIS/issues/new) with your Rhino build, input settings, expected result and a screenshot. Share a small example boundary only if you have permission to publish it.
 
-**Project by [Amirreza Masaeli](https://github.com/AmirRezaMasaeli)** · This repository distributes documentation and example geometry. The compiled plug-in is available under Releases. Its source is private. [Third-party notices](THIRD-PARTY-NOTICES.txt)
+This repository distributes documentation and example geometry. The compiled plug-in is available under Releases. Its source is private. [Third-party notices](THIRD-PARTY-NOTICES.txt)
